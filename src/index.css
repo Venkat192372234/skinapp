@@ -1,0 +1,54 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "DM Sans", ui-sans-serif, system-ui, sans-serif;
+  
+  --color-neon-mint: #00FFC6;
+  --color-electric-blue: #0099FF;
+  --color-surface: #0c1512;
+  --color-surface-dim: #0c1512;
+  --color-surface-bright: #323b37;
+  --color-surface-container-lowest: #07100c;
+  --color-surface-container-low: #141d1a;
+  --color-surface-container: #18211e;
+  --color-surface-container-high: #232c28;
+  --color-surface-container-highest: #2d3732;
+  --color-on-surface: #dbe5de;
+  --color-on-surface-variant: #b9cbc1;
+  --color-severity-high: #FF4D4D;
+  --color-severity-medium: #FFA500;
+  --color-severity-low: #0099FF;
+
+  --radius-xl: 1.5rem;
+}
+
+@layer base {
+  body {
+    @apply bg-surface text-on-surface font-sans;
+  }
+}
+
+@layer components {
+  .glass-card {
+    @apply bg-white/5 backdrop-blur-xl border border-white/10;
+  }
+}
+
+@keyframes scan {
+  0% { transform: translateY(-100px); }
+  100% { transform: translateY(calc(100vh - 100px)); }
+}
+
+.animate-scan {
+  animation: scan 3s linear infinite;
+}
+
+@keyframes spin-slow {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+
+.animate-spin-slow {
+  animation: spin-slow 10s linear infinite;
+}

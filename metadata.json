@@ -1,0 +1,8 @@
+{
+  "name": "SkinScan AI",
+  "description": "Advanced neural networks trained on millions of dermatological images to provide clinical-grade clarity at home.",
+  "requestFramePermissions": [
+    "camera"
+  ],
+  "majorCapabilities": []
+}
